@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width
+  , initial-scale=1.0">
+  <title>To-revian Site</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loading">
+    <p>Loading...</p>
+    <div id="loading-screen"></div>
+  </div>
+  <header>
+    
+    <h1>To-revian</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="menu.html">メニュー</a></li>
+        <li><a href="info.html">店舗情報</a></li>
+        <li><a href="question.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+    <button id="dark">⛅</button>
+  </header>
+  <main>
+    <section class="question">
+    <h2>お問い合わせ</h2>
+
+    <p>ご予約やご質問などがございましたら、下記フォームよりお問い合わせください。</p>
+    <form class="contact-form" id="contact-form">
+       <label>
+           お名前
+         <input type="text" name="name" placeholder="名前を入力してください">
+       </label>
+       <label>
+          メールアドレス
+           <input type="email" name="email" placeholder="example@mail.com">
+       </label>
+       <label>
+         お問い合わせ内容・ご予約内容
+         <textarea name="message" rows="5" placeholder="内容を入力してください"></textarea>
+       </label>
+       <button type="submit">送信</button>
+       <p id="form-message"></p>
+    </form>
+   </section>
+
+  </main>
+  <footer>
+    <p>営業時間<br>03:00~やる気が続くまで</p>
+    <p>&copy; 2068 To-revian</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

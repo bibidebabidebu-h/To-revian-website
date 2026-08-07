@@ -1,0 +1,296 @@
+@charset 'UTF-8';
+/*
+VARIABLES（いろ）
+================================================ */
+:root {
+    --light-green: #ccff5e;
+    --green: #80ab2b;
+    --brown: #403632;
+    --white: #fff;
+    --green-u: #8fbe30;
+    --yellow: #f6ff00;
+    --oswald-font: 'Oswald', sans-serif;
+}
+
+/*header*/
+header{
+  background-color: #80ab2b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+header h1{
+  margin: 0;
+  font-size: 2rem;
+}
+
+/*dark*/
+#dark{
+    background:none;
+    border:none;
+    font-size:1.5rem;
+    cursor:pointer;
+    /*マウスカーソルが切り替わる様にできるプロパティ*/
+}
+
+#dark:hover{
+    transform:scale(1.1);
+    /*大きさを1.1倍にするプロパティ*/
+}
+
+body.dark{
+    background:#222;
+    color:white;
+}
+
+body.dark header{
+    background:#2f2f2f;
+}
+
+body.dark footer{
+    background:#2f2f2f;
+}
+
+body.dark .menu-card{
+    background:#444;
+    color:white;
+}
+
+body.dark .info-text,
+body.dark .contact-form,
+body.dark .maindish-item{
+    background:#555;
+}
+
+
+
+/*loading*/
+#loading {
+  background-color: var(--green-u);
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+#loading-screen{
+  background-color: var(--light-green);
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  translate: 0 100vh;
+}
+#loading p {
+  font-size: 2rem;
+  font-family: var(--oswald-font);
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+nav a:hover {
+    color: var(--yellow);
+}
+/*HOME(index.html)*/
+.hero {
+    text-align: center;
+}
+
+.hero img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+
+.about {
+    text-align: center;
+    padding: 40px;
+}
+
+/*flexbox*/
+.maindish-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: var(--green-u);
+    padding: 20px;
+}
+
+
+.maindish-item img {
+    width: 300px;
+}
+
+
+
+/*MENU*/
+.menu-list{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+
+.menu-card{
+    background-color:#fff;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 3px 8px #ccc;
+}
+
+
+
+/*店舗情報(contact.html)*/
+.shop-info{
+    padding:40px;
+}
+.shop-info h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+.info-grid{
+    display:grid;
+    grid-template-columns: auto ;
+    gap:40px;
+    align-items:center;
+}
+.info-text{
+    background:var(--green-u);
+    padding:20px;
+    border-radius:10px;
+}
+.info-text p{
+    margin-bottom:10px;
+}
+
+
+.form-move{
+    text-align:center;
+    margin:10px 0;
+}
+.label {
+    text-align:center;
+    margin-bottom:30px;
+}
+.button-a{
+  display: inline-block;
+  color: #fff;
+  background-color: var(--green-u);
+  padding: 1em 2em;
+  border-radius: 8px;
+  
+}
+.button-a:hover {
+    color: var(--yellow);
+    background-color: var(--green-u);
+}
+
+
+.access{
+    padding:40px;
+}
+.access h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+.access ul{
+    list-style: none;
+    background: var(--green-u);
+    padding: 20px;
+    border-radius: 10px;
+
+    gap:10px;
+    display: grid;
+}
+
+
+
+.map{
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.map iframe{
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+}
+
+
+
+
+/*お問い合わせ(question.html)*/
+.question{
+    text-align:center;
+    background-color:white;
+    padding:40px;
+}
+.question h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+.question p{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.contact-form{
+    width:500px;
+    margin:auto;
+    background:var(--green-u);
+    padding:30px;
+    border-radius:10px;
+}
+
+.contact-form label{
+    display:block;
+    margin-bottom:20px;
+}
+
+.contact-form input,.contact-form textarea{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+    border:none;
+    border-radius:5px;
+}
+
+.contact-form button{
+    display:inline-block;
+    margin:auto;
+    background:var(--brown);
+    color:white;
+    border:none;
+    padding:1em 2em;
+    border-radius:8px;
+}
+
+.contact-form button:hover{
+    background:var(--yellow);
+    color:var(--brown);
+}
+
+/*footer*/
+footer {
+    background-color: var(--green-u);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 8px 0;
+}
